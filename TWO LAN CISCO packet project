@@ -1,0 +1,43 @@
+Two-LAN Network Configuration Using Cisco Packet Tracer
+
+Project Overview
+
+Designed a network consisting of two separate LANs connected through a router using Cisco Packet Tracer.
+
+Technologies Used
+
+- Cisco Packet Tracer
+- Router
+- Switches
+- Ethernet connections
+- IPv4 addressing
+
+Network Configuration
+
+LAN 1
+
+- Network: 10.10.0.0/24
+- Router IP: 10.10.0.5
+- PC IPs: 10.10.0.1, 10.10.0.2, 10.10.0.3
+
+LAN 2
+
+- Network: 190.10.10.0/24
+- Router IP: 190.10.10.5
+- PC IPs: 190.10.10.1, 190.10.10.2, 190.10.10.3
+
+Objectives
+
+- Understand LAN connectivity.
+- Configure IPv4 addresses.
+- Connect two networks using a router.
+- Understand inter-network communication.
+- Perform network connectivity testing.
+
+Learning Outcomes
+
+Gained practical knowledge of basic networking, IP addressing, router configuration, and network troubleshooting.
+
+Project Status
+
+Completed topology design. Inter-network connectivity testing to be documented.
